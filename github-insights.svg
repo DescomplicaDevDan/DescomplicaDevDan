@@ -8,7 +8,7 @@
 <text x="30" y="122" fill="#a4b5a8" font-size="17">REPOSITÓRIOS PÚBLICOS</text>
 <text x="395" y="92" fill="#32e64f" font-size="38">8</text>
 <text x="395" y="122" fill="#a4b5a8" font-size="17">LINGUAGENS</text>
-<text x="760" y="92" fill="#32e64f" font-size="38">5</text>
+<text x="760" y="92" fill="#32e64f" font-size="38">6</text>
 <text x="760" y="122" fill="#a4b5a8" font-size="17">ESTRELAS RECEBIDAS</text>
 <path d="M30 148h1040" stroke="#174822"/>
 <text x="30" y="184" fill="#e6eee8" font-size="26">Linguagens em todo o meu GitHub público</text>
@@ -45,5 +45,5 @@
 <rect x="280" y="583" width="620" height="20" rx="5" fill="#14291b"/>
 <rect x="280" y="583" width="3.57" height="20" rx="5" fill="#45b7ff"/>
 <text x="30" y="650" fill="#a4b5a8" font-size="16">Proporção por bytes de código · inclui forks · não mede proficiência</text>
-<text x="30" y="675" fill="#a4b5a8" font-size="15">Atualizado em 2026-12-06 17:59 UTC</text>
+<text x="30" y="675" fill="#a4b5a8" font-size="15">Atualizado em 2026-12-07 23:01 UTC</text>
 </g></svg>
