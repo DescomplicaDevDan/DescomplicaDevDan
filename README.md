@@ -77,13 +77,13 @@ Filtros por categoria, busca por produtos e ingredientes e carregamento sob dema
 <summary>Consultar linguagens em texto e como os dados são calculados</summary>
 
 <!-- insights:start -->
-Atualizado em **2026-12-07 23:01 UTC**. **20 repositórios públicos**, **8 linguagens** e **6 estrelas recebidas**. Forks incluídos: **2**.
+Atualizado em **2026-12-08 21:27 UTC**. **20 repositórios públicos**, **8 linguagens** e **6 estrelas recebidas**. Forks incluídos: **2**.
 
 | Linguagem | Proporção do código |
 | :--- | ---: |
-| TypeScript | 45.44% |
-| Jupyter Notebook | 25.35% |
-| CSS | 16.34% |
+| TypeScript | 45.46% |
+| Jupyter Notebook | 25.34% |
+| CSS | 16.33% |
 | HTML | 6.52% |
 | Python | 2.68% |
 | JavaScript | 2.28% |
